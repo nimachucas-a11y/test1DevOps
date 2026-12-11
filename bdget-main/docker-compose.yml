@@ -8,6 +8,6 @@ services:
       - "8080:8080"
     environment:
       - spring.datasource.url=jdbc:oracle:thin:@s2eazr8t9kfhqm3e_tp?TNS_ADMIN=/app/oracle_wallet/
-      - spring.datasource.username=java_bd
+      - spring.datasource.username=java_bd1
       - spring.datasource.password=ClaseFullStack1-
     restart: always

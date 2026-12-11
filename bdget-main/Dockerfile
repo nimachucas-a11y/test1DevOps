@@ -18,7 +18,7 @@ COPY --from=buildstage /app/target/bdget-0.0.1-SNAPSHOT.jar /app/bdget.jar
 
 COPY Wallet_N72BZHZWYZGTE7OH /app/wallet
 
-ENV TNS_ADMIN=/app/wallet
+ENV TNS_ADMIN=/app/wallett
 EXPOSE 8080
 
 ENTRYPOINT [ "java", "-jar","/app/bdget.jar" ]

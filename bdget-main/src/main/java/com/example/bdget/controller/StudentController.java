@@ -41,7 +41,7 @@ public class StudentController {
     }
 
     @PostMapping
-    public Student creaStudent(@RequestBody Student student) {
+    public Studentt creaStudent(@RequestBody Student student) {
         return studentService.createStudent(student);
     }
     
